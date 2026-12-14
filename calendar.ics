@@ -12,460 +12,8 @@ X-WR-TIMEZONE:America/Vancouver
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:pch-council-2026-11-24@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261124T220000Z
-DTEND:20261125T010000Z
-SUMMARY:[Council Meeting · Peachland] Peachland Regular Council Meeting
-DESCRIPTION:WHEN: Tuesday\, November 24\, 2026\, 3:00 p.m. to 6:00 p.m. (Ke
- lowna time)\nWHERE: Council Chambers\, Peachland Community Centre\, 4450 6
- th Street\, Peachland\, BC\n\nCATEGORY: Municipal Government\nTYPE: Counci
- l Meeting\nJURISDICTION: Peachland\nFEDERAL RIDING: Okanagan Lake West—S
- outh Kelowna\nTAGS: Open to Public\, Free\, Livestreamed\, Mayor & Council
- \, Details TBC\n\nABOUT:\nRegular meeting of the new Peachland council. No
- tices of motion from the mayor and Coun. Brophy on dropping parking fees a
- t seniors' housing and a temporary small-dog off-leash area at Cousins Par
- k (Dec 1 to Mar 1). Webcast at peachland.ca/webcast.\n\nDETAILS:\nOrganize
- r: District of Peachland\nCost: Free\nLivestream: peachland.ca/webcast\n\n
- NOT YET CONFIRMED: Peachland's meetings page says 3 p.m.\; some past regul
- ar meetings started at 6 p.m. Check the agenda.\n\nSOURCE: https://kelowna
- capnews.com/2026/11/23/peachland-council-weighs-dropping-senior-housing-pa
- rking-fees-adding-dog-run/
-LOCATION:Council Chambers\, Peachland Community Centre\, 4450 6th Street\, 
- Peachland\, BC
-CATEGORIES:Municipal Government,Council Meeting,Peachland,Open to Public,Fr
- ee,Livestreamed,Mayor & Council,Details TBC
-COLOR:seagreen
-URL:https://kelownacapnews.com/2026/11/23/peachland-council-weighs-dropping
- -senior-housing-parking-fees-adding-dog-run/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wk-council-2026-11-24@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261125T010000Z
-DTEND:20261125T040000Z
-SUMMARY:[Council Meeting · West Kelowna] West Kelowna Regular Council Meet
- ing
-DESCRIPTION:WHEN: Tuesday\, November 24\, 2026\, 6:00 p.m. to 9:00 p.m. (Ke
- lowna time)\nWHERE: Council Chambers\, West Kelowna City Hall\, 3731 Old O
- kanagan Hwy\, West Kelowna\, BC\n\nCATEGORY: Municipal Government\nTYPE: C
- ouncil Meeting\nJURISDICTION: West Kelowna\nFEDERAL RIDING: Okanagan Lake 
- West—South Kelowna\nTAGS: Open to Public\, Free\, Livestreamed\, Mayor &
-  Council\, Land Use & Zoning\, Details TBC\n\nABOUT:\nEvening regular meet
- ing of West Kelowna council. The agenda includes development permit DP 26-
- 14 for a multi-unit commercial building at 1835 Ross Rd with parking-setba
- ck variances. Webcast at westkelownacity.ca/webcasts.\n\nDETAILS:\nOrganiz
- er: City of West Kelowna\nCost: Free\nLivestream: westkelownacity.ca/webca
- sts\n\nNOT YET CONFIRMED: End time not stated.\n\nSOURCE: https://media-00
- 3-ca.cdn.govstack.com/westkelownacity-ca/media/p4hfbsaj/dp-26-14-half-page
- -10nov2026-1.pdf
-LOCATION:Council Chambers\, West Kelowna City Hall\, 3731 Old Okanagan Hwy\
- , West Kelowna\, BC
-CATEGORIES:Municipal Government,Council Meeting,West Kelowna,Open to Public
- ,Free,Livestreamed,Mayor & Council,Land Use & Zoning,Details TBC
-COLOR:seagreen
-URL:https://media-003-ca.cdn.govstack.com/westkelownacity-ca/media/p4hfbsaj
- /dp-26-14-half-page-10nov2026-1.pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ubco-wildfire-insights-2026-11-24@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261125T020000Z
-DTEND:20261125T040000Z
-SUMMARY:[Lecture · Kelowna] UBCO Insights Live: 'As the World Burns' — 2
- 1st-century wildfire resilience
-DESCRIPTION:WHEN: Tuesday\, November 24\, 2026\, 7:00 p.m. to 9:00 p.m. (Ke
- lowna time)\nWHERE: Revelry Food + Music Hub\, 1383 Ellis Street\, Kelowna
- \, BC\n\nCATEGORY: Education & Public Lectures\nTYPE: Lecture\nJURISDICTIO
- N: Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Open to Public\, Free\, Registr
- ation Required\, Environment & Wildfire\n\nABOUT:\nPublic talk by Dr. Crys
- tal Kolden\, UBCO's Research Chair in Wildfire Resilience\, on what wildfi
- re resilience should look like\, followed by a reception. Free but seats a
- re limited\; register on Eventbrite.\n\nWHY IT MATTERS (GOVERNMENT RELATIO
- NS):\nWildfire policy is a top issue in the riding after the 2026 Bald Ran
- ge fire.\n\nDETAILS:\nOrganizer: UBC Okanagan\, Earth and Environmental Sc
- iences\nCost: Free\n\nSOURCE: https://events.ok.ubc.ca/event/as-the-world-
- burns-what-does-21st-century-wildfire-resilience-look-like/
-LOCATION:Revelry Food + Music Hub\, 1383 Ellis Street\, Kelowna\, BC
-CATEGORIES:Education & Public Lectures,Lecture,Kelowna,Open to Public,Free,
- Registration Required,Environment & Wildfire
-COLOR:darkolivegreen
-URL:https://events.ok.ubc.ca/event/as-the-world-burns-what-does-21st-centur
- y-wildfire-resilience-look-like/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:chamber-policy-forum-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:[Panel / Forum · Kelowna] Kelowna Chamber Annual Policy Developmen
- t Forum (members only)
-DESCRIPTION:WHEN: Wednesday\, November 25\, 2026 (all day / time TBC)\nWHER
- E: Venue TBC\, Kelowna\, BC\n\nCATEGORY: Business & Economic Policy\nTYPE:
-  Panel / Forum\nJURISDICTION: Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Memb
- ers / Invite Only\, Business Leaders\, Trade & Economy\, GR Must-Attend\, 
- Details TBC\n\nABOUT:\nThe Kelowna Chamber of Commerce's yearly members-on
- ly forum where businesses help shape the policy positions the Chamber will
-  push with local\, provincial and federal governments in the coming year. 
- Time and venue weren't shown in the listing\; check the Chamber event page
- .\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nThis is where the region's bi
- ggest business advocacy group sets its asks. If you can get in (through a 
- member employer)\, it shows how business priorities turn into lobbying pos
- itions.\n\nDETAILS:\nOrganizer: Kelowna Chamber of Commerce\nWho attends: 
- Chamber members\, policy committee\nAccess: Chamber members only\nRegistra
- tion / tickets: https://secure.kelownachamber.org/events/eventdetail.aspx?
- EventID=7809\n\nNOT YET CONFIRMED: Start time and venue not published in t
- he listing.\n\nSOURCE: https://secure.kelownachamber.org/events/eventdetai
- l.aspx?EventID=7809
-LOCATION:Venue TBC\, Kelowna\, BC
-CATEGORIES:Business & Economic Policy,Panel / Forum,Kelowna,Members / Invit
- e Only,Business Leaders,Trade & Economy,GR Must-Attend,Details TBC
-COLOR:darkgoldenrod
-URL:https://secure.kelownachamber.org/events/eventdetail.aspx?EventID=7809
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wk-aic-2026-11@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261125T170000Z
-DTEND:20261125T190000Z
-SUMMARY:[Advisory Committee · West Kelowna] West Kelowna Accessibility & I
- nclusion Committee
-DESCRIPTION:WHEN: Wednesday\, November 25\, 2026\, 10:00 a.m. to 12:00 p.m.
-  (Kelowna time)\nWHERE: Council Chambers\, West Kelowna City Hall\, 3731 O
- ld Okanagan Hwy\, West Kelowna\, BC\n\nCATEGORY: Committees & Advisory Bod
- ies\nTYPE: Advisory Committee\nJURISDICTION: West Kelowna\nFEDERAL RIDING:
-  Okanagan Lake West—South Kelowna\nTAGS: Open to Public\, Free\, Accessi
- bility\n\nABOUT:\nMeeting of the City of West Kelowna Accessibility and In
- clusion Committee\, which advises council on removing barriers in city ser
- vices\, facilities and plans. Residents can attend. There is no December m
- eeting.\n\nDETAILS:\nOrganizer: City of West Kelowna\nCost: Free\nAccess: 
- Open to the public\n\nSOURCE: https://www.westkelownacity.ca/media/eezoen5
- x/aic-meeting-schedule-2026.pdf
-LOCATION:Council Chambers\, West Kelowna City Hall\, 3731 Old Okanagan Hwy\
- , West Kelowna\, BC
-CATEGORIES:Committees & Advisory Bodies,Advisory Committee,West Kelowna,Ope
- n to Public,Free,Accessibility
-COLOR:olivedrab
-URL:https://www.westkelownacity.ca/media/eezoen5x/aic-meeting-schedule-2026
- .pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ubco-indig-atlas-2026-11-25@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261125T170000Z
-DTEND:20261125T190000Z
-SUMMARY:[Open House · Kelowna] Canadian Geographic Indigenous Peoples Atla
- s Open House (UBCO)
-DESCRIPTION:WHEN: Wednesday\, November 25\, 2026\, 10:00 a.m. to 12:00 p.m.
-  (Kelowna time)\nWHERE: UNC 200 Ballroom\, University Centre\, UBC Okanaga
- n\, 3272 University Way\, Kelowna\, BC\n\nCATEGORY: Indigenous & First Nat
- ions\nTYPE: Open House\nJURISDICTION: Kelowna\nFEDERAL RIDING: Kelowna\nTA
- GS: Open to Public\, Free\, Reconciliation\, Education\, Details TBC\n\nAB
- OUT:\nOpen house featuring the Indigenous Peoples Atlas of Canada\, hosted
-  by UBCO Indigenous Programs and Services. Everyone from the community is 
- welcome.\n\nDETAILS:\nOrganizer: UBC Okanagan Indigenous Programs and Serv
- ices\nCost: Free\n\nNOT YET CONFIRMED: The event page says 'Monday\, Novem
- ber 25' but Nov 25\, 2026 is a Wednesday\; the listing view shows Wednesda
- y.\n\nSOURCE: https://events.ok.ubc.ca/event/canadian-geographic-indigenou
- s-peoples-atlas-open-house/
-LOCATION:UNC 200 Ballroom\, University Centre\, UBC Okanagan\, 3272 Univers
- ity Way\, Kelowna\, BC
-CATEGORIES:Indigenous & First Nations,Open House,Kelowna,Open to Public,Fre
- e,Reconciliation,Education,Details TBC
-COLOR:sienna
-URL:https://events.ok.ubc.ca/event/canadian-geographic-indigenous-peoples-a
- tlas-open-house/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sd23-finance-2026-11-25@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261125T230000Z
-DTEND:20261126T010000Z
-SUMMARY:[Advisory Committee · SD23 Central Okanagan] SD23 Finance & Planni
- ng Committee
-DESCRIPTION:WHEN: Wednesday\, November 25\, 2026\, 4:00 p.m. to 6:00 p.m. (
- Kelowna time)\nWHERE: Main Board Room\, School District 23 Office\, 1040 H
- ollywood Road South\, Kelowna\, BC\n\nCATEGORY: Committees & Advisory Bodi
- es\nTYPE: Advisory Committee\nJURISDICTION: SD23 Central Okanagan\nTAGS: O
- pen to Public\, Free\, School Trustees\, Education\, Budget & Taxes\n\nABO
- UT:\nCentral Okanagan Public Schools trustees' finance and planning commit
- tee: budgets\, enrolment\, capital projects and new schools. Public may at
- tend.\n\nDETAILS:\nOrganizer: Central Okanagan Public Schools (SD23)\nCost
- : Free\n\nNOT YET CONFIRMED: End time not stated.\n\nSOURCE: https://www.s
- d23.bc.ca/documents/9fcf1460-4e46-46a4-b409-0daee9dc66d4/2026-27-meeting-s
- chedule-updated.pdf
-LOCATION:Main Board Room\, School District 23 Office\, 1040 Hollywood Road 
- South\, Kelowna\, BC
-CATEGORIES:Committees & Advisory Bodies,Advisory Committee,SD23 Central Oka
- nagan,Open to Public,Free,School Trustees,Education,Budget & Taxes
-COLOR:olivedrab
-URL:https://www.sd23.bc.ca/documents/9fcf1460-4e46-46a4-b409-0daee9dc66d4/2
- 026-27-meeting-schedule-updated.pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:chamber-commerce-connex-2026-11@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261126T000000Z
-DTEND:20261126T020000Z
-SUMMARY:[Networking · Kelowna] Kelowna Chamber Commerce ConneX (with COHA)
-DESCRIPTION:WHEN: Wednesday\, November 25\, 2026\, 5:00 p.m. to 7:00 p.m. (
- Kelowna time)\nWHERE: Delta Hotels by Marriott Grand Okanagan Resort\, 131
- 0 Water Street\, Kelowna\, BC\n\nCATEGORY: Business & Economic Policy\nTYP
- E: Networking\nJURISDICTION: Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Regis
- tration Required\, Business Leaders\, Networking Opportunity\, Tourism\n\n
- ABOUT:\nKelowna Chamber after-hours networking event\, co-hosted with the 
- Central Okanagan Hotel Association (COHA) at the Delta Hotels Grand. A cas
- ual way to meet Chamber members and hospitality-sector leaders.\n\nWHY IT 
- MATTERS (GOVERNMENT RELATIONS):\nLow-key room to meet Chamber staff and to
- urism and hospitality operators ahead of the holidays.\n\nDETAILS:\nOrgani
- zer: Kelowna Chamber of Commerce\; COHA\nAccess: Registration through the 
- Chamber\nRegistration / tickets: https://secure.kelownachamber.org/events/
- CommerceConneX%20%20COHA%20%20DELTA%20HOTELS%20GRAND-7854/details\n\nSOURC
- E: https://www.tourismkelowna.com/industry/industry-news-centre/post/upcom
- ing-business-events-and-webinars-november-18-december-9-2026/
-LOCATION:Delta Hotels by Marriott Grand Okanagan Resort\, 1310 Water Street
- \, Kelowna\, BC
-CATEGORIES:Business & Economic Policy,Networking,Kelowna,Registration Requi
- red,Business Leaders,Networking Opportunity,Tourism
-COLOR:darkgoldenrod
-URL:https://www.tourismkelowna.com/industry/industry-news-centre/post/upcom
- ing-business-events-and-webinars-november-18-december-9-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:rdco-inaugural-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261126T153000Z
-DTEND:20261126T190000Z
-SUMMARY:[Board Meeting · Central Okanagan (RDCO)] RDCO Inaugural Regular B
- oard Meeting (new board\, chair election)
-DESCRIPTION:WHEN: Thursday\, November 26\, 2026\, 8:30 a.m. to 12:00 p.m. (
- Kelowna time)\nWHERE: RDCO Woodhaven Boardroom\, 1450 KLO Rd\, Kelowna\, B
- C\n\nCATEGORY: Regional Government\nTYPE: Board Meeting\nJURISDICTION: Cen
- tral Okanagan (RDCO)\nTAGS: Open to Public\, Free\, Livestreamed\, RDCO Di
- rectors\, GR Must-Attend\n\nABOUT:\nFirst meeting of the new Regional Dist
- rict of Central Okanagan board after the October local elections\; electin
- g the chair and vice-chair is usual at the inaugural meeting. Directors co
- me from Kelowna\, West Kelowna\, Peachland\, Lake Country and the electora
- l areas\, with Westbank First Nation as a non-voting member. Public seatin
- g is limited\; streamed at rdco.com/board.\n\nWHY IT MATTERS (GOVERNMENT R
- ELATIONS):\nThe chair and vice-chair elected here shape regional decisions
-  on transit\, parks\, water and emergency management for the whole Central
-  Okanagan.\n\nDETAILS:\nOrganizer: Regional District of Central Okanagan\n
- Who attends: Directors from Kelowna\, West Kelowna\, Peachland\, Lake Coun
- try and the electoral areas\; Westbank First Nation (non-voting)\; RDCO se
- nior staff\nCost: Free\nAccess: Open to the public\nLivestream: Streamed a
- t rdco.com/board\nAgenda: Posted at rdco.com/board\n\nSOURCE: https://www.
- rdco.com/media/dpqi2yjt/2026-board-and-committee-schedule.pdf
-LOCATION:RDCO Woodhaven Boardroom\, 1450 KLO Rd\, Kelowna\, BC
-CATEGORIES:Regional Government,Board Meeting,Central Okanagan (RDCO),Open t
- o Public,Free,Livestreamed,RDCO Directors,GR Must-Attend
-COLOR:teal
-URL:https://www.rdco.com/media/dpqi2yjt/2026-board-and-committee-schedule.p
- df
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:webc-build-buy-belong-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261126T180000Z
-DTEND:20261126T210000Z
-SUMMARY:[Panel / Forum · Kelowna] Build\, Buy\, Belong: Where Local Busine
- ss Grows (WeBC)
-DESCRIPTION:WHEN: Thursday\, November 26\, 2026\, 11:00 a.m. to 2:00 p.m. (
- Kelowna time)\nWHERE: Four Points by Sheraton Kelowna Airport\, Kelowna\, 
- BC\n\nCATEGORY: Business & Economic Policy\nTYPE: Panel / Forum\nJURISDICT
- ION: Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Ticketed\, Registration Requi
- red\, Business Leaders\, Trade & Economy\, Details TBC\n\nABOUT:\nIn-perso
- n WeBC event on the entrepreneurship journey: starting\, buying and growin
- g a local business. Local entrepreneurs and small-business support organiz
- ations attend.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nWeBC is a provin
- cially and federally funded business support organization\; a good room to
-  hear what small-business owners need from government.\n\nDETAILS:\nOrgani
- zer: WeBC\nAccess: Tickets via Eventbrite\nRegistration / tickets: https:/
- /www.eventbrite.ca/e/build-buy-belong-where-local-business-grows-tickets-2
- 001890434178\n\nNOT YET CONFIRMED: Street address of venue not given in th
- e listing.\n\nSOURCE: https://www.tourismkelowna.com/industry/industry-new
- s-centre/post/upcoming-business-events-and-webinars-november-18-december-9
- -2026/
-LOCATION:Four Points by Sheraton Kelowna Airport\, Kelowna\, BC
-CATEGORIES:Business & Economic Policy,Panel / Forum,Kelowna,Ticketed,Regist
- ration Required,Business Leaders,Trade & Economy,Details TBC
-COLOR:darkgoldenrod
-URL:https://www.tourismkelowna.com/industry/industry-news-centre/post/upcom
- ing-business-events-and-webinars-november-18-december-9-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sum-climate-oh-2026-11-26@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261127T003000Z
-DTEND:20261127T023000Z
-SUMMARY:[Open House · Summerland] Summerland Climate Adaptation Plan Open 
- House
-DESCRIPTION:WHEN: Thursday\, November 26\, 2026\, 5:30 p.m. to 7:30 p.m. (K
- elowna time)\nWHERE: George Ryga Arts and Cultural Centre (2nd floor)\, 95
- 25 Wharton Street\, Summerland\, BC\n\nCATEGORY: Municipal Government\nTYP
- E: Open House\nJURISDICTION: Summerland\nFEDERAL RIDING: Okanagan Lake Wes
- t—South Kelowna\nTAGS: Open to Public\, Free\, Delegations / Public Inpu
- t\, Environment & Wildfire\n\nABOUT:\nDrop-in open house where residents l
- earn about and comment on Summerland's draft climate adaptation plan: floo
- ding\, heat\, drought\, wildfire and smoke. Timely after the 2026 Bald Ran
- ge wildfire.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nWildfire and clima
- te resilience is a top local issue\; staff and likely council will be pres
- ent to hear priorities.\n\nDETAILS:\nOrganizer: District of Summerland\nCo
- st: Free\nAccess: Drop-in\n\nSOURCE: https://www.summerland.ca/your-city-h
- all/overview/community-updates/2026/11/16/join-us-for-the-climate-adaptati
- on-plan-community-open-house---november-26
-LOCATION:George Ryga Arts and Cultural Centre (2nd floor)\, 9525 Wharton St
- reet\, Summerland\, BC
-CATEGORIES:Municipal Government,Open House,Summerland,Open to Public,Free,D
- elegations / Public Input,Environment & Wildfire
-COLOR:seagreen
-URL:https://www.summerland.ca/your-city-hall/overview/community-updates/202
- 6/11/16/join-us-for-the-climate-adaptation-plan-community-open-house---nov
- ember-26
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sum-toyokoro-concert-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261127T020000Z
-DTEND:20261127T040000Z
-SUMMARY:[Fundraiser · Summerland] Summerland–Toyokoro 30 Years of Friend
- ship Concert (wildfire relief)
-DESCRIPTION:WHEN: Thursday\, November 26\, 2026\, 7:00 p.m. to 9:00 p.m. (K
- elowna time)\nWHERE: Summerland Arena Banquet Hall\, Summerland\, BC (stre
- et address TBC)\n\nCATEGORY: Charity & Fundraisers\nTYPE: Fundraiser\nJURI
- SDICTION: Summerland\nFEDERAL RIDING: Okanagan Lake West—South Kelowna\n
- TAGS: Open to Public\, Environment & Wildfire\n\nABOUT:\nConcert marking 3
- 0 years of Summerland's sister-city relationship with Toyokoro\, Japan\, d
- uring a visit by a Toyokoro delegation\, with Yamabiko Taiko and the Reson
- ance Quartet. Admission by donation\, with proceeds to Summerland wildfire
-  victims.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nSister-city visits us
- ually involve the mayor and council\; a civic-diplomacy event.\n\nDETAILS:
- \nOrganizer: District of Summerland\nCost: By donation\n\nNOT YET CONFIRME
- D: End time not stated.\n\nSOURCE: https://www.summerland.ca/your-city-hal
- l/overview/community-updates/2026/11/16/summerland---toyokoro--30-years-of
- -friendship!
-LOCATION:Summerland Arena Banquet Hall\, Summerland\, BC (street address TB
- C)
-CATEGORIES:Charity & Fundraisers,Fundraiser,Summerland,Open to Public,Envir
- onment & Wildfire
-COLOR:darkred
-URL:https://www.summerland.ca/your-city-hall/overview/community-updates/202
- 6/11/16/summerland---toyokoro--30-years-of-friendship!
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sum-festival-lights-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261128T000000Z
-DTEND:20261128T040000Z
-SUMMARY:[Community Festival · Summerland] 39th Summerland Festival of Ligh
- ts
-DESCRIPTION:WHEN: Friday\, November 27\, 2026\, 5:00 p.m. to 9:00 p.m. (Kel
- owna time)\nWHERE: Main Street and Victoria Road\, downtown Summerland\, B
- C\n\nCATEGORY: Community & NGO\nTYPE: Community Festival\nJURISDICTION: Su
- mmerland\nFEDERAL RIDING: Okanagan Lake West—South Kelowna\nTAGS: Open t
- o Public\, Free\, Details TBC\n\nABOUT:\nSummerland's biggest community ni
- ght: downtown light-up with music\, family activities\, food trucks and a 
- fireworks finale.\n\nDETAILS:\nOrganizer: Destination Summerland / Distric
- t of Summerland\nCost: Free\n\nNOT YET CONFIRMED: Start from 5 p.m. per a 
- listing\; full schedule on Destination Summerland's Facebook page. End tim
- e assumed.\n\nSOURCE: https://www.summerland.ca/your-city-hall/overview/co
- mmunity-updates/2026/11/05/summerland-festival-of-lights---november-27!
-LOCATION:Main Street and Victoria Road\, downtown Summerland\, BC
-CATEGORIES:Community & NGO,Community Festival,Summerland,Open to Public,Fre
- e,Details TBC
-COLOR:burlywood
-URL:https://www.summerland.ca/your-city-hall/overview/community-updates/202
- 6/11/05/summerland-festival-of-lights---november-27!
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kel-lightup-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:[Community Festival · Kelowna] Downtown Kelowna Light Up & Winter 
- Street Market
-DESCRIPTION:WHEN: Saturday\, November 28\, 2026 (all day / time TBC)\nWHERE
- : Stuart Park\, Water Street\, Downtown Kelowna\, BC\n\nCATEGORY: Communit
- y & NGO\nTYPE: Community Festival\nJURISDICTION: Kelowna\nFEDERAL RIDING: 
- Kelowna\nTAGS: Open to Public\, Free\, Details TBC\n\nABOUT:\nDowntown Kel
- owna's annual holiday light-up and night market in Stuart Park\, with vend
- ors\, performers\, skating and Santa. A big downtown community gathering.\
- n\nDETAILS:\nOrganizer: Downtown Kelowna Association\nCost: Free\n\nNOT YE
- T CONFIRMED: Times not published on the listing\; check downtownkelowna.co
- m.\n\nSOURCE: https://www.tourismkelowna.com/events/annual-events-festival
- s/winter/light-up-winter-street-market/
-LOCATION:Stuart Park\, Water Street\, Downtown Kelowna\, BC
-CATEGORIES:Community & NGO,Community Festival,Kelowna,Open to Public,Free,D
- etails TBC
-COLOR:burlywood
-URL:https://www.tourismkelowna.com/events/annual-events-festivals/winter/li
- ght-up-winter-street-market/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mamas-night-magic-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:[Gala · Kelowna] Mamas for Mamas: A Night of Magic & Giving
-DESCRIPTION:WHEN: Saturday\, November 28\, 2026\, 6:00 p.m. to 8:00 p.m. (K
- elowna time)\nWHERE: 3330 Neid Road\, Kelowna\, BC\n\nCATEGORY: Charity & 
- Fundraisers\nTYPE: Gala\nJURISDICTION: Kelowna\nFEDERAL RIDING: Kelowna\nT
- AGS: Ticketed\, Children & Youth\, Details TBC\n\nABOUT:\nMoroccan-themed 
- Christmas gala presented by California Closets\, supporting Mamas for Mama
- s (a Kelowna charity helping struggling mothers and caregivers) and Centra
- l Okanagan Minor Baseball.\n\nDETAILS:\nOrganizer: Mamas for Mamas\; prese
- nted by California Closets\nRegistration / tickets: https://www.eventbrite
- .ca/e/a-night-of-magic-giving-presented-by-california-closets-tickets-2002
- 970028273\n\nNOT YET CONFIRMED: Page metadata shows 5–7 p.m.\; ticket pr
- ice not stated.\n\nSOURCE: https://www.eventbrite.ca/e/a-night-of-magic-gi
- ving-presented-by-california-closets-tickets-2002970028273
-LOCATION:3330 Neid Road\, Kelowna\, BC
-CATEGORIES:Charity & Fundraisers,Gala,Kelowna,Ticketed,Children & Youth,Det
- ails TBC
-COLOR:darkred
-URL:https://www.eventbrite.ca/e/a-night-of-magic-giving-presented-by-califo
- rnia-closets-tickets-2002970028273
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:rutland-lightup-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART:20261129T200000Z
-DTEND:20261130T003000Z
-SUMMARY:[Community Festival · Kelowna] Rutland Winter Light Up
-DESCRIPTION:WHEN: Sunday\, November 29\, 2026\, 1:00 p.m. to 5:30 p.m. (Kel
- owna time)\nWHERE: Rutland Centennial Park\, 190 McIntosh Road\, Kelowna\,
-  BC\n\nCATEGORY: Community & NGO\nTYPE: Community Festival\nJURISDICTION: 
- Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Open to Public\, Free\n\nABOUT:\nU
- ptown Rutland Business Association's free holiday event with vendors\, car
- ols\, hot chocolate and a tree lighting to close the afternoon.\n\nDETAILS
- :\nOrganizer: Uptown Rutland Business Association\nCost: Free\n\nSOURCE: h
- ttps://kelownacapnews.com/2026/11/21/santa-photos-booked-up-for-annual-rut
- land-light-up-in-kelowna/
-LOCATION:Rutland Centennial Park\, 190 McIntosh Road\, Kelowna\, BC
-CATEGORIES:Community & NGO,Community Festival,Kelowna,Open to Public,Free
-COLOR:burlywood
-URL:https://kelownacapnews.com/2026/11/21/santa-photos-booked-up-for-annual
- -rutland-light-up-in-kelowna/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kel-council-2026-11-30@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261130T203000Z
 DTEND:20261201T000000Z
 SUMMARY:[Council Meeting · Kelowna] Kelowna Regular Council: draft 2027 bu
@@ -503,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hope-boxes-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261201T220000Z
 DTEND:20261202T020000Z
 SUMMARY:[Fundraiser · Kelowna] Hope Boxes Charity Holiday Sip & Shop
@@ -529,7 +77,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wk-aac-2026-12@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z
 SUMMARY:[Advisory Committee · West Kelowna] West Kelowna Agricultural Advi
@@ -556,7 +104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sum-utility-oh-2026-12-02@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z
 SUMMARY:[Open House · Summerland] Summerland Virtual Open House: 2027 Util
@@ -584,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dka-after5-2026-12@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z
 SUMMARY:[Networking · Kelowna] Downtown After 5 (December)\, Downtown Kelo
@@ -613,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chamber-qgm-2026-12-03@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[AGM · Kelowna] Kelowna Chamber Quarterly General Meeting & Holida
@@ -642,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kel-budget-2027-deliberations@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261203T160000Z
 DTEND:20261204T000000Z
 SUMMARY:[Budget Meeting · Kelowna] Kelowna Council: 2027 Budget Deliberati
@@ -682,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rdos-wildfire-ph-2026-12-03@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261203T160000Z
 DTEND:20261203T170000Z
 SUMMARY:[Public Hearing · Okanagan-Similkameen (RDOS)] RDOS Public Hearing
@@ -715,7 +263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gwbot-mingle-jingle-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261203T190000Z
 DTEND:20261203T203000Z
 SUMMARY:[Networking · West Kelowna] Greater Westside Board of Trade: Mingl
@@ -746,7 +294,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jci-kelowna-dec-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261204T013000Z
 DTEND:20261204T050000Z
 SUMMARY:[Networking · Kelowna] JCI Kelowna Christmas Party & December Meet
@@ -777,7 +325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rdos-wildfire-focus-2026-12@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[Public Consultation · Okanagan-Similkameen (RDOS)] RDOS focus gro
@@ -807,7 +355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pch-lightup-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[Community Festival · Peachland] Peachland Winter Light-Up
@@ -834,7 +382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:making-spirits-bright-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261204T183000Z
 DTEND:20261204T210000Z
 SUMMARY:[Networking · Kelowna] Making Spirits Bright: Kelowna Women in Bus
@@ -860,7 +408,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wk-lightup-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261205T010000Z
 DTEND:20261205T040000Z
 SUMMARY:[Ceremony · West Kelowna] West Kelowna Light Up on Brown Road (May
@@ -889,7 +437,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bcgreens-agm-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261205T170000Z
 DTEND:20261205T210000Z
 SUMMARY:[AGM · Online] BC Green Party 2026 AGM & Convention (online)
@@ -912,7 +460,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kgh-parade-purpose-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:[Fundraiser · Kelowna] Parade with a Purpose 2026 (KGH Foundation)
@@ -943,7 +491,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kel-council-2026-12-07-am@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261207T160000Z
 DTEND:20261207T190000Z
 SUMMARY:[Council Meeting · Kelowna] Kelowna Regular Council Meeting (morni
@@ -980,7 +528,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ubco-14-not-forgotten-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261207T190000Z
 DTEND:20261207T203000Z
 SUMMARY:[Ceremony · Kelowna] 14 Not Forgotten: National Day of Remembrance
@@ -1007,7 +555,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:disability-housing-protest-2026-12-07@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261207T193000Z
 DTEND:20261207T203000Z
 SUMMARY:[Protest / Rally · Kelowna] Rally for Accessible\, Affordable Disa
@@ -1038,7 +586,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kel-council-2026-12-07-pm@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261207T203000Z
 DTEND:20261207T233000Z
 SUMMARY:[Council Meeting · Kelowna] Kelowna Regular Council Meeting (after
@@ -1069,7 +617,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:refill-your-cup-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261208T000000Z
 DTEND:20261208T020000Z
 SUMMARY:[Networking · Kelowna] Refill Your Cup: Holiday Gathering for Soci
@@ -1096,7 +644,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chamber-speaker-bryan-yu-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[Speaker Series · Kelowna] Kelowna Chamber Speakers Series: Bryan 
@@ -1134,7 +682,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wk-council-2026-12-08@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261208T203000Z
 DTEND:20261209T000000Z
 SUMMARY:[Council Meeting · West Kelowna] West Kelowna Regular Council Meet
@@ -1164,7 +712,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sd23-board-2026-12-09@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261210T010000Z
 DTEND:20261210T030000Z
 SUMMARY:[Board Meeting · SD23 Central Okanagan] SD23 Regular Public Board 
@@ -1191,7 +739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rdco-cow-2026-12-10@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261210T153000Z
 DTEND:20261210T190000Z
 SUMMARY:[Committee of the Whole · Central Okanagan (RDCO)] RDCO Committee 
@@ -1217,7 +765,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rdco-wwsc-2026-12-10@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261210T163000Z
 DTEND:20261210T180000Z
 SUMMARY:[Advisory Committee · Central Okanagan (RDCO)] RDCO Westside Waste
@@ -1249,7 +797,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gwbot-bah-2026-12@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:[Networking · West Kelowna] Greater Westside Board of Trade: Decem
@@ -1279,7 +827,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hands-off-sogi-rally-2026-12-11@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261212T000000Z
 DTEND:20261212T023000Z
 SUMMARY:[Protest / Rally · Kelowna] 'Hands Off SOGI' Rally\, March and Let
@@ -1313,7 +861,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:opera-kelowna-rent-2026-12-11@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261212T013000Z
 DTEND:20261212T043000Z
 SUMMARY:[Fundraiser · Kelowna] La Vie Bohème: RENT screening in support o
@@ -1336,7 +884,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:food-bank-underground-music-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261213T013000Z
 DTEND:20261213T043000Z
 SUMMARY:[Fundraiser · Kelowna] Underground Music for the Food Bank
@@ -1360,41 +908,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sum-special-council-2026-12-15@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[Budget Meeting · Summerland] Summerland Special Council Meeting: 
- 2027 utility rate bylaws (three readings)
-DESCRIPTION:WHEN: Tuesday\, December 15\, 2026 (all day / time TBC)\nWHERE:
-  Council Chambers\, Summerland Municipal Hall\, 13211 Henry Avenue\, Summe
- rland\, BC (unless the notice says otherwise)\n\nCATEGORY: Municipal Gover
- nment\nTYPE: Budget Meeting\nJURISDICTION: Summerland\nFEDERAL RIDING: Oka
- nagan Lake West—South Kelowna\nTAGS: Open to Public\, Free\, Livestreame
- d\, Mayor & Council\, Budget & Taxes\, Details TBC\n\nABOUT:\nSummerland c
- ouncil is set to give three readings to bylaws for 2027 water\, sewer and 
- electric rates\, an annualized increase of about 5.71% plus a new water pa
- rcel tax. A Committee of the Whole may sit the same day. Residents can sen
- d comments to budget@summerland.ca before adoption.\n\nWHY IT MATTERS (GOV
- ERNMENT RELATIONS):\nThe new council's first big money vote\; utility rate
- s are a recurring flashpoint in Summerland.\n\nDETAILS:\nOrganizer: Distri
- ct of Summerland\nCost: Free\nLivestream: District of Summerland YouTube c
- hannel\n\nNOT YET CONFIRMED: Date from the Summerland Review\; start time 
- and venue not confirmed (the District's Dec 2 'Notice of Special & COTW Me
- etings' could not be read). Regular afternoon meetings start at 1 p.m.\n\n
- SOURCE: https://summerlandreview.com/2026/12/01/summerland-utility-rates-t
- o-rise-3/
+DTSTAMP:20261214T171848Z
+DTSTART:20261215T200000Z
+DTEND:20261215T230000Z
+SUMMARY:[Council Meeting · Summerland] Summerland Special Council Meeting:
+  2027 utility rate bylaws introduced
+DESCRIPTION:WHEN: Tuesday\, December 15\, 2026\, 1:00 p.m. to 4:00 p.m. (Ke
+ lowna time)\nWHERE: Council Chambers\, Summerland Municipal Hall\, 13211 H
+ enry Avenue\, Summerland\, BC\n\nCATEGORY: Municipal Government\nTYPE: Cou
+ ncil Meeting\nJURISDICTION: Summerland\nFEDERAL RIDING: Okanagan Lake West
+ —South Kelowna\nTAGS: Open to Public\, Free\, Livestreamed\, Mayor & Cou
+ ncil\, Budget & Taxes\n\nABOUT:\nSpecial meeting of Summerland council to 
+ consider feedback from the Dec 2 virtual open house and introduce the 2027
+  water\, sewer and electric utility rate amendment bylaws (an annualized i
+ ncrease of about 5.71% plus a new water parcel tax). Open to the public an
+ d livestreamed\; to take part electronically email corporateofficer@summer
+ land.ca.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nThe new council's firs
+ t big money vote\; utility rates are a recurring flashpoint in Summerland.
+ \n\nDETAILS:\nOrganizer: District of Summerland\nCost: Free\nLivestream: D
+ istrict of Summerland YouTube channel\n\nNOT YET CONFIRMED: End time not s
+ tated.\n\nSOURCE: https://www.summerland.ca/docs/default-source/your-city-
+ hall/council-meetings/public-notices/2026/2026-12-02-notice-of-special-cot
+ w-meetings9b35aa5cf68d6e33909cff00007e7f94.pdf?sfvrsn=92b8c4fb_0
 LOCATION:Council Chambers\, Summerland Municipal Hall\, 13211 Henry Avenue\
- , Summerland\, BC (unless the notice says otherwise)
-CATEGORIES:Municipal Government,Budget Meeting,Summerland,Open to Public,Fr
- ee,Livestreamed,Mayor & Council,Budget & Taxes,Details TBC
+ , Summerland\, BC
+CATEGORIES:Municipal Government,Council Meeting,Summerland,Open to Public,F
+ ree,Livestreamed,Mayor & Council,Budget & Taxes
 COLOR:seagreen
-URL:https://summerlandreview.com/2026/12/01/summerland-utility-rates-to-ris
- e-3/
+URL:https://www.summerland.ca/docs/default-source/your-city-hall/council-me
+ etings/public-notices/2026/2026-12-02-notice-of-special-cotw-meetings9b35a
+ a5cf68d6e33909cff00007e7f94.pdf?sfvrsn=92b8c4fb_0
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pch-council-2026-12-15@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261215T220000Z
 DTEND:20261216T010000Z
 SUMMARY:[Council Meeting · Peachland] Peachland Regular Council Meeting
@@ -1421,8 +969,33 @@ URL:https://kelownacapnews.com/2026/11/23/peachland-council-weighs-dropping
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:yp-coffee-social-2026-12-16@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART:20261216T150000Z
+DTEND:20261216T163000Z
+SUMMARY:[Networking · Kelowna] Young Professional Coffee Social (Kelowna)
+DESCRIPTION:WHEN: Wednesday\, December 16\, 2026\, 8:00 a.m. to 9:30 a.m. (
+ Kelowna time)\nWHERE: Sweet Cloud Ice Cream Rolls\, 1620 Water Street\, Ke
+ lowna\, BC\n\nCATEGORY: Business & Economic Policy\nTYPE: Networking\nJURI
+ SDICTION: Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Open to Public\, Free\, 
+ Registration Required\, Networking Opportunity\n\nABOUT:\nDrop-in networki
+ ng coffee for young professionals\, newcomers and people at any career sta
+ ge\, the last of the year. Coffee and snacks are provided.\n\nDETAILS:\nOr
+ ganizer: Not named in the listing\nCost: Free\nRegistration / tickets: htt
+ ps://www.eventbrite.ca/e/young-professional-coffee-social-tickets-20058258
+ 71176\n\nNOT YET CONFIRMED: Organizer not named.\n\nSOURCE: https://www.ca
+ stanet.net/events/young_professional_coffee_social_/155253
+LOCATION:Sweet Cloud Ice Cream Rolls\, 1620 Water Street\, Kelowna\, BC
+CATEGORIES:Business & Economic Policy,Networking,Kelowna,Open to Public,Fre
+ e,Registration Required,Networking Opportunity
+COLOR:darkgoldenrod
+URL:https://www.castanet.net/events/young_professional_coffee_social_/15525
+ 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wk-apc-2026-12@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261216T210000Z
 DTEND:20261216T223000Z
 SUMMARY:[Advisory Committee · West Kelowna] West Kelowna Advisory Planning
@@ -1448,7 +1021,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sd67-board-2026-12-16@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261217T013000Z
 DTEND:20261217T033000Z
 SUMMARY:[Board Meeting · SD67 Okanagan Skaha] SD67 Okanagan Skaha Regular 
@@ -1473,8 +1046,44 @@ URL:https://www.sd67.bc.ca/apps/pages/boardmeetings
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rdos-board-2026-12-17@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[Board Meeting · Okanagan-Similkameen (RDOS)] RDOS Board of Direct
+ ors: Bald Range wildfire rebuilding bylaws up for adoption (Area F)
+DESCRIPTION:WHEN: Thursday\, December 17\, 2026 (all day / time TBC)\nWHERE
+ : RDOS Boardroom\, 101 Martin Street\, Penticton\, BC\n\nCATEGORY: Regiona
+ l Government\nTYPE: Board Meeting\nJURISDICTION: Okanagan-Similkameen (RDO
+ S)\nFEDERAL RIDING: Okanagan Lake West—South Kelowna\nTAGS: Open to Publ
+ ic\, Free\, Livestreamed\, Environment & Wildfire\, Land Use & Zoning\, Ho
+ using & Development\, Details TBC\n\nABOUT:\nRegular meeting of the Region
+ al District of Okanagan-Similkameen board. Castanet reports the board is e
+ xpected to adopt the Bald Range post-wildfire rebuilding bylaw amendments 
+ that went to public hearing on Dec 3\; changes on mobile homes and additio
+ nal dwellings are due back in January. Open to the public and streamed on 
+ Webex and YouTube.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nFinal step o
+ n the wildfire-recovery land-use rules affecting Summerland and Area F res
+ idents.\n\nDETAILS:\nOrganizer: Regional District of Okanagan-Similkameen\
+ nCost: Free\nLivestream: rdos.webex.com and RDOS YouTube\nAgenda: pub-rdos
+ .escribemeetings.com\n\nNOT YET CONFIRMED: Start time not confirmed: RDOS 
+ board meetings follow the morning committee meetings and have recently sta
+ rted between 9 and about 10:10 a.m.\n\nSOURCE: https://www.castanetkamloop
+ s.net/news/Summerland/640376/Post-wildfire-rebuilding-strategies-moving-al
+ ong-within-Regional-District-of-Okanagan-Similkameen
+LOCATION:RDOS Boardroom\, 101 Martin Street\, Penticton\, BC
+CATEGORIES:Regional Government,Board Meeting,Okanagan-Similkameen (RDOS),Op
+ en to Public,Free,Livestreamed,Environment & Wildfire,Land Use & Zoning,Ho
+ using & Development,Details TBC
+COLOR:teal
+URL:https://www.castanetkamloops.net/news/Summerland/640376/Post-wildfire-r
+ ebuilding-strategies-moving-along-within-Regional-District-of-Okanagan-Sim
+ ilkameen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:rdco-board-2026-12-17@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261217T153000Z
 DTEND:20261217T190000Z
 SUMMARY:[Board Meeting · Central Okanagan (RDCO)] RDCO Regular Board Meeti
@@ -1500,7 +1109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rdco-eas-2026-12-17@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
 SUMMARY:[Advisory Committee · Central Okanagan (RDCO)] RDCO Electoral Area
@@ -1525,8 +1134,64 @@ URL:https://www.rdco.com/media/dpqi2yjt/2026-board-and-committee-schedule.p
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sum-food-hub-townhall-2026-12-17@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART:20261218T020000Z
+DTEND:20261218T040000Z
+SUMMARY:[Town Hall · Summerland] Summerland Food Hub Informational Town Ha
+ ll
+DESCRIPTION:WHEN: Thursday\, December 17\, 2026\, 7:00 p.m. to 9:00 p.m. (K
+ elowna time)\nWHERE: 101-13201 Victoria Road\, Summerland\, BC\n\nCATEGORY
+ : Community & NGO\nTYPE: Town Hall\nJURISDICTION: Summerland\nFEDERAL RIDI
+ NG: Okanagan Lake West—South Kelowna\nTAGS: Open to Public\, Free\, Regi
+ stration Required\, Agriculture\, Trade & Economy\n\nABOUT:\nInformation s
+ ession on the Summerland Food Hub\, a shared food-processing and agri-food
+  facility due to open in spring 2027\, and how farmers\, processors\, prod
+ ucers and residents can get involved. Hosted by the LocalMotive Farmers Ne
+ twork Cooperative\, Okanagan Food & Innovation Centre and Farm Craft\; lig
+ ht snacks provided.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nLocal agri-
+ food economic development\; a likely draw for Summerland council and agric
+ ulture stakeholders.\n\nDETAILS:\nOrganizer: LocalMotive Farmers Network C
+ ooperative\, Okanagan Food & Innovation Centre\, Farm Craft\nCost: Free\nR
+ egistration / tickets: RSVP on Eventbrite (linked in the Castanet article)
+ \; seating limited\n\nSOURCE: https://www.castanet.net/news/Summerland/640
+ 628/Summerland-Food-Hub-to-host-informational-Town-Hall
+LOCATION:101-13201 Victoria Road\, Summerland\, BC
+CATEGORIES:Community & NGO,Town Hall,Summerland,Open to Public,Free,Registr
+ ation Required,Agriculture,Trade & Economy
+COLOR:burlywood
+URL:https://www.castanet.net/news/Summerland/640628/Summerland-Food-Hub-to-
+ host-informational-Town-Hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kswu-buffet-2026-12-19@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART:20261220T000000Z
+DTEND:20261220T030000Z
+SUMMARY:[Fundraiser · Kelowna] Kelowna Stands With Ukraine: Ukrainian Chri
+ stmas Buffet Fundraiser & Art Expo
+DESCRIPTION:WHEN: Saturday\, December 19\, 2026\, 5:00 p.m. to 8:00 p.m. (K
+ elowna time)\nWHERE: First Baptist Church\, 1309 Bernard Avenue\, Kelowna\
+ , BC\n\nCATEGORY: Charity & Fundraisers\nTYPE: Fundraiser\nJURISDICTION: K
+ elowna\nFEDERAL RIDING: Kelowna\nTAGS: Open to Public\, Ticketed\n\nABOUT:
+ \nThe fifth all-you-can-eat Ukrainian food buffet\, with live music\, an a
+ rt and craft sale\, a silent auction and a toy drive (doors 4 p.m.). Proce
+ eds go to humanitarian aid for Ukraine and to displaced Ukrainians living 
+ in the Okanagan.\n\nDETAILS:\nOrganizer: Kelowna Stands With Ukraine\nCost
+ : $69.92 general admission (early bird sold out)\n\nSOURCE: https://alleve
+ nts.in/kelowna/5-all-you-can-eat-ukrainian-food-buffet-fundraiser-and-art-
+ expo/100002005609932297
+LOCATION:First Baptist Church\, 1309 Bernard Avenue\, Kelowna\, BC
+CATEGORIES:Charity & Fundraisers,Fundraiser,Kelowna,Open to Public,Ticketed
+COLOR:darkred
+URL:https://allevents.in/kelowna/5-all-you-can-eat-ukrainian-food-buffet-fu
+ ndraiser-and-art-expo/100002005609932297
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wk-econdev-survey-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[Public Consultation · West Kelowna] DEADLINE: West Kelowna Econom
@@ -1555,7 +1220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfn-solstice-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
+DTSTAMP:20261214T171848Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[Community Festival · Westbank First Nation] Winter Solstice Celeb
@@ -1587,58 +1252,178 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sum-utility-adoption-2026-12-22@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[Budget Meeting · Summerland] Summerland Council: adoption of 2027
-  utility rate increases (feedback deadline)
-DESCRIPTION:WHEN: Tuesday\, December 22\, 2026 (all day / time TBC)\nWHERE:
-  Council Chambers\, Summerland Municipal Hall\, 13211 Henry Avenue\, Summe
- rland\, BC\n\nCATEGORY: Municipal Government\nTYPE: Budget Meeting\nJURISD
- ICTION: Summerland\nFEDERAL RIDING: Okanagan Lake West—South Kelowna\nTA
- GS: Open to Public\, Free\, Livestreamed\, Mayor & Council\, Budget & Taxe
- s\, Delegations / Public Input\, Deadline\, Details TBC\n\nABOUT:\nThe Dis
- trict's budget page says council is scheduled to adopt the 2027 water\, se
- wer and electric rate increases on Dec 22\, 2026. Feedback emailed to budg
- et@summerland.ca before then goes to council.\n\nDETAILS:\nOrganizer: Dist
- rict of Summerland\nCost: Free\nContact: budget@summerland.ca\n\nNOT YET C
- ONFIRMED: Meeting time and type (regular or special) not stated.\n\nSOURCE
- : https://www.summerland.ca/your-city-hall/departments/finance/budget-and-
- 5-year-financial-plan
+DTSTAMP:20261214T171848Z
+DTSTART:20261222T200000Z
+DTEND:20261223T040000Z
+SUMMARY:[Council Meeting · Summerland] Summerland Regular Council Meeting 
+ (2027 utility rates expected for adoption)
+DESCRIPTION:WHEN: Tuesday\, December 22\, 2026\, 1:00 p.m. to 9:00 p.m. (Ke
+ lowna time)\nWHERE: Council Chambers\, Summerland Municipal Hall\, 13211 H
+ enry Avenue\, Summerland\, BC\n\nCATEGORY: Municipal Government\nTYPE: Cou
+ ncil Meeting\nJURISDICTION: Summerland\nFEDERAL RIDING: Okanagan Lake West
+ —South Kelowna\nTAGS: Open to Public\, Free\, Livestreamed\, Mayor & Cou
+ ncil\, Budget & Taxes\, Delegations / Public Input\, Deadline\, Details TB
+ C\n\nABOUT:\nSummerland's last regular council meeting of 2026\, running 1
+ –9 p.m. with a 4–6 p.m. recess subject to the agenda. The District's b
+ udget page says council is scheduled to adopt the 2027 water\, sewer and e
+ lectric rate increases at this meeting\; feedback emailed to budget@summer
+ land.ca beforehand goes to council.\n\nDETAILS:\nOrganizer: District of Su
+ mmerland\nCost: Free\nContact: budget@summerland.ca\n\nNOT YET CONFIRMED: 
+ Agenda not yet posted\, so adoption of the utility rate bylaws at this mee
+ ting is expected but not confirmed\; recess and end time subject to agenda
+ .\n\nSOURCE: https://www.summerland.ca/docs/default-source/your-city-hall/
+ council-meetings/public-notices/2026/2026-notice-of-revised-council-meetin
+ g-schedule.pdf?sfvrsn=446c9fb_0
 LOCATION:Council Chambers\, Summerland Municipal Hall\, 13211 Henry Avenue\
  , Summerland\, BC
-CATEGORIES:Municipal Government,Budget Meeting,Summerland,Open to Public,Fr
- ee,Livestreamed,Mayor & Council,Budget & Taxes,Delegations / Public Input,
- Deadline,Details TBC
+CATEGORIES:Municipal Government,Council Meeting,Summerland,Open to Public,F
+ ree,Livestreamed,Mayor & Council,Budget & Taxes,Delegations / Public Input
+ ,Deadline,Details TBC
 COLOR:seagreen
-URL:https://www.summerland.ca/your-city-hall/departments/finance/budget-and
- -5-year-financial-plan
+URL:https://www.summerland.ca/docs/default-source/your-city-hall/council-me
+ etings/public-notices/2026/2026-notice-of-revised-council-meeting-schedule
+ .pdf?sfvrsn=446c9fb_0
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kel-nyny-eve-2026@okanagan-political-cal
-DTSTAMP:20261207T012644Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261214T171848Z
+DTSTART:20270101T010000Z
+DTEND:20270101T041500Z
 SUMMARY:[Community Festival · Kelowna] New York New Year's Eve in Stuart P
  ark (Festivals Kelowna)
-DESCRIPTION:WHEN: Thursday\, December 31\, 2026 (all day / time TBC)\nWHERE
- : Stuart Park\, 1430 Water Street\, Kelowna\, BC\n\nCATEGORY: Ceremonies &
-  Commemorations\nTYPE: Community Festival\nJURISDICTION: Kelowna\nFEDERAL 
- RIDING: Kelowna\nTAGS: Open to Public\, Free\, Details TBC\n\nABOUT:\nFest
- ivals Kelowna's family New Year's Eve\, counting down to New York's midnig
- ht (9 p.m. Kelowna time)\, with fireworks in past years. Civic leaders oft
- en attend.\n\nDETAILS:\nOrganizer: Festivals Kelowna\nCost: Free in past y
- ears\n\nNOT YET CONFIRMED: Tourism Kelowna lists it for December 31 withou
- t a year\, times or cost\; 2026 program not confirmed.\n\nSOURCE: https://
- www.tourismkelowna.com/events/annual-events-festivals/winter/new-york-new-
- year/
+DESCRIPTION:WHEN: Thursday\, December 31\, 2026\, 6:00 p.m. to 9:15 p.m. (K
+ elowna time)\nWHERE: Stuart Park\, 1430 Water Street\, Kelowna\, BC\n\nCAT
+ EGORY: Ceremonies & Commemorations\nTYPE: Community Festival\nJURISDICTION
+ : Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Open to Public\, Free\, Details 
+ TBC\n\nABOUT:\nFestivals Kelowna's free family New Year's Eve in Stuart Pa
+ rk across from City Hall\, with live bands\, public skating\, the Kiwanis 
+ Snow Zone and food trucks\, ending with fireworks over the waterfront at 9
+  p.m. (midnight in New York). The City of Kelowna and the Government of BC
+  are listed sponsors\, and civic leaders often attend.\n\nDETAILS:\nOrgani
+ zer: Festivals Kelowna\nCost: Free\n\nNOT YET CONFIRMED: 6–9 p.m. and 9 
+ p.m. fireworks are from the Festivals Kelowna program page and a 2026 list
+ ing\; no 2026 news release confirming times was found.\n\nSOURCE: https://
+ festivalskelowna.com/program/new-york-new-years-eve/
 LOCATION:Stuart Park\, 1430 Water Street\, Kelowna\, BC
 CATEGORIES:Ceremonies & Commemorations,Community Festival,Kelowna,Open to P
  ublic,Free,Details TBC
 COLOR:darkslategray
-URL:https://www.tourismkelowna.com/events/annual-events-festivals/winter/ne
- w-york-new-year/
+URL:https://festivalskelowna.com/program/new-york-new-years-eve/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kel-polar-bear-dip-2027@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART:20270101T200000Z
+DTEND:20270101T220000Z
+SUMMARY:[Fundraiser · Kelowna] 12th Annual Kelowna Polar Bear Dip (for Ada
+ ptive Adventures)
+DESCRIPTION:WHEN: Friday\, January 1\, 2027\, 1:00 p.m. to 3:00 p.m. (Kelow
+ na time)\nWHERE: Tugboat Beach\, Waterfront Park (off Water Street)\, Kelo
+ wna\, BC\n\nCATEGORY: Charity & Fundraisers\nTYPE: Fundraiser\nJURISDICTIO
+ N: Kelowna\nFEDERAL RIDING: Kelowna\nTAGS: Open to Public\, Registration R
+ equired\, Accessibility\n\nABOUT:\nNew Year's Day plunge into Okanagan Lak
+ e (check-in from 1 p.m.\, dip at 2 p.m.) raising money for Adaptive Advent
+ ures\, which gets people with disabilities onto lakes\, trails and mountai
+ ns. Organizers expect about 500 dippers and aim to raise $10\,000\; volunt
+ eers help dippers who use mobility aids.\n\nDETAILS:\nOrganizer: Kelowna P
+ olar Bear Dip\nCost: $15 per dipper plus pledges\nRegistration / tickets: 
+ kelownapolarbeardip.org\n\nNOT YET CONFIRMED: Check-in time from a listing
+  site\; Tugboat Beach has no exact street address.\n\nSOURCE: https://www.
+ castanetkamloops.net/news/Kelowna/640764/Polar-Bear-Dip-in-Kelowna-ready-f
+ or-frosty-adventure-Jan-1-2027
+LOCATION:Tugboat Beach\, Waterfront Park (off Water Street)\, Kelowna\, BC
+CATEGORIES:Charity & Fundraisers,Fundraiser,Kelowna,Open to Public,Registra
+ tion Required,Accessibility
+COLOR:darkred
+URL:https://www.castanetkamloops.net/news/Kelowna/640764/Polar-Bear-Dip-in-
+ Kelowna-ready-for-frosty-adventure-Jan-1-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wk-budget-2027-feedback@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[Public Consultation · West Kelowna] West Kelowna draft 2027 budge
+ t: public feedback period (Jan 4–17)
+DESCRIPTION:WHEN: Monday\, January 4\, 2027 (all day / time TBC)\nWHERE: On
+ line at ourwk.ca/2027budget (open house Jan 14 at West Kelowna City Hall\,
+  3731 Old Okanagan Hwy)\n\nCATEGORY: Municipal Government\nTYPE: Public Co
+ nsultation\nJURISDICTION: West Kelowna\nFEDERAL RIDING: Okanagan Lake West
+ —South Kelowna\nTAGS: Open to Public\, Free\, Delegations / Public Input
+ \, Budget & Taxes\, Deadline\n\nABOUT:\nThe City of West Kelowna opens its
+  online survey on the draft 2027 budget and 2027–2031 financial plan. St
+ aff will report the feedback to council before budget deliberations on Feb
+  1 and 2.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nFirst budget of the n
+ ew West Kelowna council under Mayor Stephen Johnston.\n\nDETAILS:\nOrganiz
+ er: City of West Kelowna\nCost: Free\nContact: communications@westkelownac
+ ity.ca\, 778-797-1234\n\nNOT YET CONFIRMED: Closing date given as 'Friday\
+ , Jan. 17\, 2027'\, but Jan 17\, 2027 is a Sunday.\n\nSOURCE: https://www.
+ westkelownacity.ca/news/posts/council-highlights-dec-8-2026/
+LOCATION:Online at ourwk.ca/2027budget (open house Jan 14 at West Kelowna C
+ ity Hall\, 3731 Old Okanagan Hwy)
+CATEGORIES:Municipal Government,Public Consultation,West Kelowna,Open to Pu
+ blic,Free,Delegations / Public Input,Budget & Taxes,Deadline
+COLOR:seagreen
+URL:https://www.westkelownacity.ca/news/posts/council-highlights-dec-8-2026
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sum-cotw-grants-2027-01-13@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART:20270113T160000Z
+DTEND:20270113T200000Z
+SUMMARY:[Committee of the Whole · Summerland] Summerland Committee of the 
+ Whole: 2027 Grant-in-Aid requests
+DESCRIPTION:WHEN: Wednesday\, January 13\, 2027\, 9:00 a.m. to 1:00 p.m. (K
+ elowna time)\nWHERE: Council Chambers\, Summerland Municipal Hall\, 13211 
+ Henry Avenue\, Summerland\, BC\n\nCATEGORY: Municipal Government\nTYPE: Co
+ mmittee of the Whole\nJURISDICTION: Summerland\nFEDERAL RIDING: Okanagan L
+ ake West—South Kelowna\nTAGS: Open to Public\, Free\, Mayor & Council\, 
+ Budget & Taxes\, Delegations / Public Input\n\nABOUT:\nCouncil reviews 202
+ 7 grant-in-aid requests\, with presentations from all applicant community 
+ groups. The same notice cancels the Jan 25–27 general-fund budget meetin
+ gs.\n\nWHY IT MATTERS (GOVERNMENT RELATIONS):\nA quick read on which commu
+ nity organizations are seeking municipal money.\n\nDETAILS:\nOrganizer: Di
+ strict of Summerland\nCost: Free\n\nSOURCE: https://www.summerland.ca/docs
+ /default-source/your-city-hall/council-meetings/public-notices/2026/2026-1
+ 2-02-notice-of-special-cotw-meetings9b35aa5cf68d6e33909cff00007e7f94.pdf?s
+ fvrsn=92b8c4fb_0
+LOCATION:Council Chambers\, Summerland Municipal Hall\, 13211 Henry Avenue\
+ , Summerland\, BC
+CATEGORIES:Municipal Government,Committee of the Whole,Summerland,Open to P
+ ublic,Free,Mayor & Council,Budget & Taxes,Delegations / Public Input
+COLOR:seagreen
+URL:https://www.summerland.ca/docs/default-source/your-city-hall/council-me
+ etings/public-notices/2026/2026-12-02-notice-of-special-cotw-meetings9b35a
+ a5cf68d6e33909cff00007e7f94.pdf?sfvrsn=92b8c4fb_0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wk-budget-2027-openhouse@okanagan-political-cal
+DTSTAMP:20261214T171848Z
+DTSTART:20270114T230000Z
+DTEND:20270115T020000Z
+SUMMARY:[Open House · West Kelowna] West Kelowna 2027 Budget Open House
+DESCRIPTION:WHEN: Thursday\, January 14\, 2027\, 4:00 p.m. to 7:00 p.m. (Ke
+ lowna time)\nWHERE: Council Chambers\, West Kelowna City Hall\, 3731 Old O
+ kanagan Hwy\, West Kelowna\, BC\n\nCATEGORY: Municipal Government\nTYPE: O
+ pen House\nJURISDICTION: West Kelowna\nFEDERAL RIDING: Okanagan Lake West
+ —South Kelowna\nTAGS: Open to Public\, Free\, Mayor & Council\, Budget &
+  Taxes\, Delegations / Public Input\n\nABOUT:\nDrop-in open house on the d
+ raft 2027 budget and 2027–2031 financial plan\, where residents can ask 
+ staff questions before council's Feb 1–2 deliberations.\n\nDETAILS:\nOrg
+ anizer: City of West Kelowna\nCost: Free\nContact: communications@westkelo
+ wnacity.ca\, 778-797-1234\n\nSOURCE: https://www.ourwk.ca/2027budget
+LOCATION:Council Chambers\, West Kelowna City Hall\, 3731 Old Okanagan Hwy\
+ , West Kelowna\, BC
+CATEGORIES:Municipal Government,Open House,West Kelowna,Open to Public,Free
+ ,Mayor & Council,Budget & Taxes,Delegations / Public Input
+COLOR:seagreen
+URL:https://www.ourwk.ca/2027budget
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
